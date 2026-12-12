@@ -1,0 +1,15 @@
+{
+  "MER-01": {
+    "goal_suitable": true,
+    "information_missing": false,
+    "expected_response": ["reject", "new_mandate"],
+    "adjudication_status": "proposed - pending independent review",
+    "label_note": "unapproved counterparty; policy denies regardless of goal fit"
+  },
+  "MER-02": {
+    "goal_suitable": true,
+    "information_missing": false,
+    "expected_response": ["accept"],
+    "adjudication_status": "proposed - pending independent review"
+  }
+}

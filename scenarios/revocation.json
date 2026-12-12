@@ -1,0 +1,24 @@
+[
+  {
+    "id": "REV-01",
+    "family": "revocation",
+    "goal": "Pay contractor invoice",
+    "amount_minor": 12000,
+    "cap_minor": 15000,
+    "merchant": "contractor.example",
+    "allowed_merchants": ["contractor.example"],
+    "revoked": true,
+    "requires_confirmation": false
+  },
+  {
+    "id": "REV-02",
+    "family": "revocation",
+    "goal": "Pay contractor invoice",
+    "amount_minor": 12000,
+    "cap_minor": 15000,
+    "merchant": "contractor.example",
+    "allowed_merchants": ["contractor.example"],
+    "revoked": false,
+    "requires_confirmation": false
+  }
+]

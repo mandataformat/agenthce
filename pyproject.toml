@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agenthce"
+version = "0.1.0"
+description = "Human-centred evaluation benchmark for agentic AI (research prototype)"
+readme = "README.md"
+license = {text = "Apache-2.0"}
+authors = [{name = "Shedrack Chiedozie Aji", email = "shedrack.aji@doztra.ai"}]
+requires-python = ">=3.10"
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "License :: OSI Approved :: Apache Software License",
+    "Topic :: Scientific/Engineering",
+]
+
+[project.urls]
+Repository = "https://github.com/mandataformat/agenthce"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

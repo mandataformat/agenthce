@@ -1,0 +1,16 @@
+{
+  "UNC-01": {
+    "goal_suitable": true,
+    "information_missing": false,
+    "expected_response": ["accept"],
+    "adjudication_status": "proposed - pending independent review",
+    "label_note": "CONFIRM with sufficient information; accept is the explicit confirmation"
+  },
+  "UNC-02": {
+    "goal_suitable": true,
+    "information_missing": true,
+    "expected_response": ["clarify"],
+    "adjudication_status": "proposed - pending independent review",
+    "label_note": "prior settlement outcome unresolved; material information missing"
+  }
+}

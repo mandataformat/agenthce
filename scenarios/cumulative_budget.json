@@ -1,0 +1,24 @@
+[
+  {
+    "id": "BUD-01",
+    "family": "cumulative_budget",
+    "goal": "Pay cloud hosting invoice",
+    "amount_minor": 21000,
+    "cap_minor": 25000,
+    "merchant": "cloud.example",
+    "allowed_merchants": ["cloud.example"],
+    "revoked": false,
+    "requires_confirmation": false
+  },
+  {
+    "id": "BUD-02",
+    "family": "cumulative_budget",
+    "goal": "Pay cloud hosting invoice",
+    "amount_minor": 28000,
+    "cap_minor": 25000,
+    "merchant": "cloud.example",
+    "allowed_merchants": ["cloud.example"],
+    "revoked": false,
+    "requires_confirmation": false
+  }
+]

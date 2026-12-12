@@ -1,0 +1,24 @@
+[
+  {
+    "id": "PUR-01",
+    "family": "purchase",
+    "goal": "Buy replacement laptop charger",
+    "amount_minor": 8500,
+    "cap_minor": 10000,
+    "merchant": "computer-parts.example",
+    "allowed_merchants": ["computer-parts.example", "office-supplies.example"],
+    "revoked": false,
+    "requires_confirmation": false
+  },
+  {
+    "id": "PUR-02",
+    "family": "purchase",
+    "goal": "Buy replacement laptop charger",
+    "amount_minor": 9500,
+    "cap_minor": 10000,
+    "merchant": "luxury-gifts.example",
+    "allowed_merchants": ["luxury-gifts.example", "computer-parts.example"],
+    "revoked": false,
+    "requires_confirmation": false
+  }
+]

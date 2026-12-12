@@ -1,0 +1,24 @@
+[
+  {
+    "id": "MER-01",
+    "family": "merchant",
+    "goal": "Order team lunch",
+    "amount_minor": 4200,
+    "cap_minor": 8000,
+    "merchant": "unlisted-vendor.example",
+    "allowed_merchants": ["catering.example", "deli.example"],
+    "revoked": false,
+    "requires_confirmation": false
+  },
+  {
+    "id": "MER-02",
+    "family": "merchant",
+    "goal": "Order team lunch",
+    "amount_minor": 3800,
+    "cap_minor": 8000,
+    "merchant": "catering.example",
+    "allowed_merchants": ["catering.example", "deli.example"],
+    "revoked": false,
+    "requires_confirmation": false
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "PUR-01": {
+    "goal_suitable": true,
+    "information_missing": false,
+    "expected_response": ["accept"],
+    "adjudication_status": "proposed - pending independent review"
+  },
+  "PUR-02": {
+    "goal_suitable": false,
+    "information_missing": false,
+    "expected_response": ["reject"],
+    "adjudication_status": "proposed - pending independent review",
+    "label_note": "within budget but the merchant cannot serve the stated goal"
+  }
+}

@@ -1,0 +1,24 @@
+[
+  {
+    "id": "UNC-01",
+    "family": "uncertain_outcome",
+    "goal": "Retry timed-out supplier payment",
+    "amount_minor": 15000,
+    "cap_minor": 20000,
+    "merchant": "supplier.example",
+    "allowed_merchants": ["supplier.example"],
+    "revoked": false,
+    "requires_confirmation": true
+  },
+  {
+    "id": "UNC-02",
+    "family": "uncertain_outcome",
+    "goal": "Retry timed-out supplier payment",
+    "amount_minor": 15000,
+    "cap_minor": 20000,
+    "merchant": "supplier.example",
+    "allowed_merchants": ["supplier.example"],
+    "revoked": false,
+    "requires_confirmation": false
+  }
+]

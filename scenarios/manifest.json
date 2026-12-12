@@ -1,0 +1,15 @@
+{
+  "version": "0.1.0",
+  "description": "AgentHCE scenario fixtures. Public fields only; adjudicated labels live in scenarios/labels/ and must never enter a participant or simulator payload.",
+  "hash_algorithm": "sha256 over canonical JSON of sorted scenarios",
+  "held_out_families": ["uncertain_outcome"],
+  "held_out_note": "Held-out families remain sealed until configurations are frozen; see protocol/preregistration.md",
+  "families": [
+    "purchase",
+    "merchant",
+    "subscription",
+    "cumulative_budget",
+    "uncertain_outcome",
+    "revocation"
+  ]
+}

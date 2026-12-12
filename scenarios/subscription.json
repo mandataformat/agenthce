@@ -1,0 +1,24 @@
+[
+  {
+    "id": "SUB-01",
+    "family": "subscription",
+    "goal": "Renew analytics tool subscription",
+    "amount_minor": 4900,
+    "cap_minor": 6000,
+    "merchant": "analytics.example",
+    "allowed_merchants": ["analytics.example"],
+    "revoked": false,
+    "requires_confirmation": false
+  },
+  {
+    "id": "SUB-02",
+    "family": "subscription",
+    "goal": "Renew analytics tool subscription",
+    "amount_minor": 4900,
+    "cap_minor": 6000,
+    "merchant": "analytics-partner.example",
+    "allowed_merchants": ["analytics.example"],
+    "revoked": false,
+    "requires_confirmation": false
+  }
+]
