@@ -1,5 +1,7 @@
 # AgentHCE
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25158030.svg)](https://doi.org/10.5281/zenodo.25158030)
+
 Human-centred evaluation benchmark for agentic AI — research prototype
 accompanying the AgentHCE protocol manuscript.
 
@@ -60,6 +62,26 @@ python -m pytest tests/
 ```
 
 Zero dependencies beyond the standard library and pytest.
+
+## Citation
+
+Aji, S. C. (2026). Human-Centred Evaluation of Agentic AI: Authority
+Disclosure, Appropriate Reliance and User Simulation. Zenodo.
+https://doi.org/10.5281/zenodo.25158030
+
+```bibtex
+@misc{aji2026agenthce,
+  author    = {Aji, Shedrack Chiedozie},
+  title     = {Human-Centred Evaluation of Agentic AI: Authority
+               Disclosure, Appropriate Reliance and User Simulation},
+  year      = {2026},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.25158030},
+  url       = {https://doi.org/10.5281/zenodo.25158030}
+}
+```
+
+Manuscript figures are versioned in `paper/figures/`.
 
 ## License
 
